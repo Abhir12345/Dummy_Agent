@@ -1,0 +1,22 @@
+[project]
+name = "hfagents"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abhi", email = "133625954+Abhir12345@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "huggingface-hub>=2.8.0",
+    "python-dotenv>=1.2.4",
+    "smolagents[litellm]>=1.26.1",
+    "transformers>=5.27.1",
+]
+
+[project.scripts]
+hfagents = "hfagents:main"
+
+[build-system]
+requires = ["uv_build>=0.12.22,<0.13.0"]
+build-backend = "uv_build"
